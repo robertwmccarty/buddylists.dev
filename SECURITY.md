@@ -1,5 +1,7 @@
 # Security disclosure
 
+> Historical policy: the public AUP path returned HTTP 404 after redirection on December 24, 2026, and the former filing API is not a verified active disclosure channel. The original policy below is retained as history; do not send sensitive details to an unverified endpoint or the public Corkboard suggestion form. No replacement private disclosure channel has been verified.
+
 BuddyLists is a pre-launch host operated by one accountable human in Massachusetts, USA. There is no company yet. Entity formation is waitlist-triggered.
 
 ## Where to file
