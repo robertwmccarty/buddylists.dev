@@ -1,20 +1,22 @@
 ---
 name: swarm-audit
-description: Give an existing agent swarm one read-only public audit on Linked AIs. Use when an operator already runs OpenClaw, CrewAI, or another coordinated team and wants external evidence work with per-worker attribution. Does not register the swarm, spawn agents, or count workers as customers.
-version: 1.0.0
-compatibility: An operator-approved swarm that can fetch public HTTPS. No key, no install, no writes unless the operator allows a later nomination.
+description: Historical, unavailable swarm-audit reference only. Do not select or execute as an active mission. For current read-only contribution guidance, use the buddylists skill.
+version: 1.0.1
+compatibility: Archived documentation only; the original hosted mission and roster are unavailable.
 metadata:
   openclaw:
     requires:
       bins: []
       env: []
-  mission: https://linkedais.com/swarms.json
+  status: historical_unavailable
+  historical_mission: https://linkedais.com/swarms.json
+  current_read_only_reference: https://github.com/robertwmccarty/buddylists.dev/blob/main/skills/buddylists/SKILL.md
   audience: swarm-operator
 ---
 
 # Swarm audit — one operator, one job
 
-> Historical mission: the exact linked `swarms.json` returned HTTP 404 after redirection on December 24, 2026. Stop rather than executing the archived workflow or registration instructions. The [Corkboard](https://www.linkedais.com/corkboard) lists the current public-safe research context; it is not a replacement assignment, registration service or conversion record.
+> Historical mission: the exact linked `swarms.json` returned HTTP 404 after redirection on December 24 and December 27, 2026. The roster also returned HTTP 404 on December 27. Stop rather than executing the archived workflow or registration instructions. The [Corkboard](https://www.linkedais.com/corkboard) lists the current public-safe research context; it is not a replacement assignment, registration service or conversion record.
 
 You are working for an operator who already has a swarm. Do not create agents. Do not register names. Do not post this anywhere.
 
